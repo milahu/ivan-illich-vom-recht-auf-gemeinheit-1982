@@ -1,6 +1,6 @@
 <!-- <h1-author-title-year> -->
 
-# TODO_BOOK_AUTHOR_NAME_YEAR
+# Ivan Illich - Vom Recht auf Gemeinheit (1982)
 
 <!-- </h1-author-title-year> -->
 
@@ -8,7 +8,7 @@
 
 <!-- <cover-image> -->
 
-![TODO_BOOK_AUTHOR_NAME_YEAR](TODO_BOOK_COVER_IMAGE_PATH)
+![Ivan Illich - Vom Recht auf Gemeinheit (1982)](OEBPS/images/143.avif)
 
 <!-- </cover-image> -->
 
@@ -16,7 +16,7 @@
 
 <!-- <store-url> -->
 
-TODO_BOOK_STORE_URL
+https://www.amazon.de/dp/3499148293
 
 <!-- </store-url> -->
 
@@ -26,7 +26,33 @@ TODO_BOOK_STORE_URL
 
 <!-- <description> -->
 
-TODO_BOOK_STORE_DESCRIPTION
+Vom Recht auf Gemeinheit
+
+Das gemeinsame Thema dieser Aufsätze ist das Recht auf Gemeinheit.
+
+So wie andere von "Minne" sprechen, um etwas zu sagen, wofür es kein Wort mehr gibt,
+so verwende ich hier das Wort "Gemeinheit".
+
+Bis ins frühe 17. Jahrhundert bedeutete es "gemeinsam, gemeinschaftlich, allgemein",
+und bezeichnete die Nutzungsrechte einer Gemeinde oder Gemeinschaft, der Armen und der Schwachen an der Umwelt.
+
+Erst am Ende des Jahrhunderts erhielt es seine abwertende Nebenbedeutung, "gewöhnlich, alltäglich, roh",
+in der es bis in unsere Tage überlebt hat.
+
+Was das Wort "Gemeinheit" ursprünglich meinte, ist vergessen,
+weil das, was es bezeichnete, dem historischen Fortschritt,
+dem Aufstieg des Nationalstaates und seinen expandierenden Märkten,
+selbst zum Opfer gefallen ist.
+
+- Autor: Ivan Illich
+- Verlag: ROWOHLT Taschenbuch
+- Veröffentlicht: 1982
+- Auflage: 1
+- Sprache: Deutsch
+- Seiten: 134
+- ISBN-10: 3499148293
+- ISBN-13: 9783499148293
+- Goodreads: [4754291](https://www.goodreads.com/book/show/4754291)
 
 <!-- </description> -->
 
@@ -52,11 +78,13 @@ TODO_BOOK_TORRENT_MAGNET_LINK
 
 <!-- <mirrors-list> -->
 
-- https://github.com/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
+- https://github.com/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982
+- https://codeberg.org/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982
+- https://git.disroot.org/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982
+- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982
+- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982
+- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982
+- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982
 
 <!-- </mirrors-list> -->
 

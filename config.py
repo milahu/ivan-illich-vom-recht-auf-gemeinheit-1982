@@ -1,6 +1,6 @@
 # TODO set config values
 
-num_pages = 0
+num_pages = 142
 
 # the cover pages are appended after the content pages
 # to preserve the page numbers of content pages
@@ -31,18 +31,18 @@ max_scan_width_mm = 215.88
 max_scan_height_mm = 355.567
 
 # physical page size (before unbinding)
-page_width_mm = 0
-page_height_mm = 0
-pages_block_depth_mm = 0
+page_width_mm = 114
+page_height_mm = 190
+pages_block_depth_mm = 7.1
 
 # physical book size
-book_width_mm = page_width_mm + 0.5 # add 0.5 mm for the softcover glue binding
+book_width_mm = 115
 book_height_mm = page_height_mm
-book_depth_mm = pages_block_depth_mm + 0.6 # add 0.6 mm for the softcover front and back
+book_depth_mm = 8.05
 
 # physical page width after unbinding
 # unbinding removes a small strip (about 5 mm width) from the inside edge
-unbinded_page_width_mm = page_width_mm - 5 # 5 mm width was removed
+unbinded_page_width_mm = 113
 
 # TODO use 4 unbinded widths:
 # 1. top width of the first page
@@ -64,8 +64,9 @@ unbinded_page_width_back_bottom_mm = unbinded_page_width_mm + 0
 # TODO should the text block height include
 # the height of running headers or running footers
 # like page numbers or chapter titles?
-text_block_width_mm = 0
-text_block_height_mm = 0
+# page 32, without the page number
+text_block_width_mm = 99
+text_block_height_mm = 165
 
 # which physical page edge is fed first into the document scanner?
 # that edge becomes the scan top edge
@@ -290,32 +291,47 @@ tessdata_base_url = "https://github.com/tesseract-ocr/tessdata_best/raw/main"
 # see also
 # https://isbndb.com/blog/book-metadata/
 
-# title = ""
+title = "Vom Recht auf Gemeinheit"
 # subtitle = ""
-# author = ""
+author = "Ivan Illich"
 # introducer = ""
 # contributor = ""
 # translator = ""
 # subject = "" # ?
-# # date = 2025
-# edition = 1
-# # extent = "123 pages"
+date = 1982
+edition = 1
+extent = "134 pages"
 # pages = 123
-# publisher = ""
-# store_url = "https://www.amazon.de/dp/0000000000"
-# language = "de"  # German
+publisher = "ROWOHLT Taschenbuch"
+store_url = "https://www.amazon.de/dp/3499148293"
+language = "de"  # German
 # language = "en"  # English
-# isbn = 0000000000000 # book number
+isbn = 9783499148293
 # asin = ""
 # doi = ""
-# goodreads = 0 # goodreads.com book ID
-# description = """
-# """
+goodreads = 4754291
+description = """
+Das gemeinsame Thema dieser Aufsätze ist das Recht auf Gemeinheit.
+
+So wie andere von "Minne" sprechen, um etwas zu sagen, wofür es kein Wort mehr gibt,
+so verwende ich hier das Wort "Gemeinheit".
+
+Bis ins frühe 17. Jahrhundert bedeutete es "gemeinsam, gemeinschaftlich, allgemein",
+und bezeichnete die Nutzungsrechte einer Gemeinde oder Gemeinschaft, der Armen und der Schwachen an der Umwelt.
+
+Erst am Ende des Jahrhunderts erhielt es seine abwertende Nebenbedeutung, "gewöhnlich, alltäglich, roh",
+in der es bis in unsere Tage überlebt hat.
+
+Was das Wort "Gemeinheit" ursprünglich meinte, ist vergessen,
+weil das, was es bezeichnete, dem historischen Fortschritt,
+dem Aufstieg des Nationalstaates und seinen expandierenden Märkten,
+selbst zum Opfer gefallen ist.
+"""
 
 
 
-github_repo_owner = ""
-github_repo_name = ""
+github_repo_owner = "milahu"
+github_repo_name = "ivan-illich-vom-recht-auf-gemeinheit-1982"
 
 # main webhoster: github pages
 canonical_url_base = f"https://{github_repo_owner}.github.io/{github_repo_name}/"
